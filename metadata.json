@@ -1,0 +1,6 @@
+{
+  "name": "دستیار ساختمان",
+  "description": "دستیار مدیر ساختمان برای مدیریت واحدها و تقسیم هوشمند قبوض مشاع آب، گاز و برق بر اساس فصل، متراژ و تعداد نفرات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

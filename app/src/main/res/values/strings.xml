@@ -1,0 +1,155 @@
+<resources>
+    <string name="app_name">دستیار ساختمان</string>
+    <string name="default_building_name">ساختمان من</string>
+
+    <!-- Navigation -->
+    <string name="nav_calculator">محاسبه و ثبت</string>
+    <string name="nav_units">واحدها و حساب</string>
+    <string name="nav_history">سابقه قبوض</string>
+
+    <!-- Theme Toggle -->
+    <string name="theme_toggle_cd">تغییر حالت روشن و تاریک</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="edit_building_name_cd">ویرایش نام ساختمان</string>
+    <string name="building_name_dialog_title">نام ساختمان</string>
+    <string name="building_name_label">نام ساختمان یا مجتمع</string>
+
+    <!-- Utility Types -->
+    <string name="utility_gas">قبض گاز</string>
+    <string name="utility_water">قبض آب</string>
+    <string name="utility_electricity">برق مشاع</string>
+    <string name="utility_charge">شارژ ماهانه</string>
+    <string name="utility_gas_short">گاز</string>
+    <string name="utility_water_short">آب</string>
+    <string name="utility_electricity_short">برق مشاع</string>
+    <string name="utility_charge_short">شارژ</string>
+
+    <!-- Charge Input Mode -->
+    <string name="charge_mode_label">نحوه محاسبه شارژ ماهانه</string>
+    <string name="charge_mode_per_unit">مبلغ ثابت هر واحد</string>
+    <string name="charge_mode_total">تقسیم مبلغ کل</string>
+    <string name="charge_per_unit_amount_label">مبلغ شارژ هر واحد (تومان)</string>
+    <string name="charge_per_unit_placeholder">مثلاً ۳۵۰,۰۰۰</string>
+
+    <!-- Periods -->
+    <string name="period_label">دوره فصلی سال</string>
+    <string name="period_first_half">۶ ماه اول سال</string>
+    <string name="period_first_half_sub">بهار و تابستان</string>
+    <string name="period_second_half">۶ ماه دوم سال</string>
+    <string name="period_second_half_sub">پاییز و زمستان</string>
+
+    <!-- Split Methods -->
+    <string name="split_method_label">مبنای تقسیم هزینه</string>
+    <string name="split_by_area">بر اساس متراژ (متر مربع)</string>
+    <string name="split_by_occupants">بر اساس تعداد نفرات</string>
+    <string name="split_equal_units">مساوی بین واحدها</string>
+    <string name="split_by_area_short">متراژ (متر²)</string>
+    <string name="split_by_occupants_short">تعداد نفرات</string>
+    <string name="split_equal_units_short">تعداد واحدها</string>
+    <string name="smart_rule_badge">پیشنهاد فصلی</string>
+
+    <!-- Active Units Selector per Period -->
+    <string name="active_units_title">واحدهای مشمول این دوره</string>
+    <string name="active_units_hint">واحدهایی که در این دوره حضور نداشتند را با لمس غیرفعال کنید تا در محاسبه لحاظ نشوند.</string>
+    <string name="active_units_select_all">فعال کردن همه</string>
+    <string name="calc_no_active_units_error">حداقل یک واحد باید برای محاسبه این دوره فعال باشد.</string>
+
+    <!-- Calculator Screen -->
+    <string name="calc_bill_amount_label">مبلغ کل قبض (تومان)</string>
+    <string name="calc_bill_amount_placeholder">مثلاً ۱,۲۵۰,۰۰۰</string>
+    <string name="calc_bill_title_label">عنوان یا ماه دوره (اختیاری)</string>
+    <string name="calc_bill_title_placeholder">مثلاً دی ماه یا دوره پاییز</string>
+    <string name="calc_save_bill">ثبت در سابقه</string>
+    <string name="calc_share_bill">ارسال گزارش</string>
+    <string name="calc_saved_snackbar">با موفقیت در سابقه و دفتر حساب واحدها ثبت شد</string>
+    <string name="calc_no_units_title">هنوز واحدی ثبت نشده است</string>
+    <string name="calc_no_units_desc">برای تقسیم قبض یا ثبت شارژ، ابتدا واحدهای ساختمان را به همراه متراژ و تعداد نفرات وارد کنید.</string>
+    <string name="calc_go_to_units">ثبت واحدهای ساختمان</string>
+    <string name="calc_enter_amount_hint">مبلغ را وارد کنید تا سهم دقیق هر واحد فعال بلافاصله محاسبه شود.</string>
+    <string name="calc_breakdown_title">سهم پرداختی واحدهای فعال</string>
+    <string name="calc_zero_occupants_error">مجموع نفرات واحدهای فعال صفر است؛ لطفاً تعداد نفرات واحدها را بررسی کنید.</string>
+    <string name="calc_zero_area_error">مجموع متراژ واحدهای فعال صفر است؛ لطفاً متراژ واحدها را بررسی کنید.</string>
+    <string name="rate_per_sqm">نرخ هر متر مربع</string>
+    <string name="rate_per_person">سهم هر نفر</string>
+    <string name="rate_per_unit">سهم هر واحد</string>
+    <string name="currency_toman">تومان</string>
+
+    <!-- Units Screen -->
+    <string name="units_summary_count">تعداد واحد</string>
+    <string name="units_summary_area">کل متراژ</string>
+    <string name="units_summary_people">کل نفرات</string>
+    <string name="unit_add_fab">افزودن واحد</string>
+    <string name="unit_add_title">افزودن واحد جدید</string>
+    <string name="unit_edit_title">ویرایش مشخصات واحد</string>
+    <string name="unit_number_label">شماره یا نام واحد</string>
+    <string name="unit_number_placeholder">مثلاً واحد ۱</string>
+    <string name="unit_resident_label">نام ساکن یا مالک (اختیاری)</string>
+    <string name="unit_resident_placeholder">مثلاً خانواده رضایی</string>
+    <string name="unit_floor_label">طبقه</string>
+    <string name="unit_area_label">متراژ (متر مربع)</string>
+    <string name="unit_occupants_label">تعداد نفرات ساکن</string>
+    <string name="unit_empty_title">لیست واحدها خالی است</string>
+    <string name="unit_empty_desc">با دکمه «ساخت سریع واحدها» یا «افزودن واحد» مشخصات واحدها را یک بار ثبت کنید تا همیشه در دسترس باشد.</string>
+    <string name="unit_quick_setup">ساخت سریع</string>
+    <string name="unit_quick_setup_title">ایجاد سریع چند واحد</string>
+    <string name="unit_quick_setup_count">تعداد کل واحدهای ساختمان</string>
+    <string name="unit_quick_setup_area">متراژ پیش‌فرض هر واحد (متر مربع)</string>
+    <string name="unit_quick_setup_people">تعداد نفرات پیش‌فرض هر واحد</string>
+    <string name="unit_quick_setup_hint">بعد از ساخت می‌توانید متراژ، تعداد نفرات و ترتیب هر واحد را جداگانه ویرایش کنید.</string>
+    <string name="unit_reorder_start">تغییر ترتیب</string>
+    <string name="unit_reorder_done">ذخیره ترتیب</string>
+    <string name="unit_auto_sort_floor">چیدمان خودکار (طبقه و واحد)</string>
+    <string name="unit_drag_hint">برای جابه‌جایی، روی هر واحد نگه دارید و به بالا یا پایین بکشید.</string>
+    <string name="unit_drag_handle_cd">کشیدن برای تغییر ترتیب</string>
+    <string name="unit_move_up_cd">انتقال واحد به بالا</string>
+    <string name="unit_move_down_cd">انتقال واحد به پایین</string>
+    <string name="unit_edit_cd">ویرایش واحد</string>
+    <string name="unit_delete_cd">حذف واحد</string>
+    <string name="unit_delete_confirm_title">حذف واحد</string>
+    <string name="unit_delete_confirm_msg">آیا از حذف این واحد مطمئن هستید؟</string>
+    <string name="unit_validation_error">لطفاً نام واحد، متراژ معتبر و تعداد نفرات را درست وارد کنید.</string>
+    <string name="unit_sqm_suffix">متر مربع</string>
+    <string name="unit_person_suffix">نفر</string>
+    <string name="unit_floor_prefix">طبقه</string>
+    <string name="unit_open_ledger">دفتر حساب و پرداخت‌ها</string>
+    <string name="unit_status_settled">تسویه کامل</string>
+    <string name="unit_status_no_bills">بدون صورتحساب</string>
+    <string name="unit_status_debt_prefix">بدهکار:</string>
+
+    <!-- Unit Ledger Screen -->
+    <string name="ledger_screen_title">دفتر حساب واحد</string>
+    <string name="ledger_back_cd">بازگشت به لیست واحدها</string>
+    <string name="ledger_share_cd">ارسال صورتحساب واحد</string>
+    <string name="ledger_total_billed">جمع کل ثبت‌شده</string>
+    <string name="ledger_total_paid">پرداخت‌شده</string>
+    <string name="ledger_remaining_debt">مانده بدهکاری</string>
+    <string name="ledger_empty_title">صورتحسابی برای این واحد ثبت نشده</string>
+    <string name="ledger_empty_desc">پس از ثبت قبض یا شارژ ماهانه در صفحه محاسبه، جزئیات بدهی و پرداخت این واحد به تفکیک اینجا نمایش داده می‌شود.</string>
+    <string name="ledger_filter_unpaid">فقط بدهکاری‌ها</string>
+    <string name="ledger_filter_paid">پرداخت‌شده‌ها</string>
+    <string name="ledger_paid_date_prefix">تاریخ پرداخت:</string>
+    <string name="ledger_tap_to_toggle_hint">برای ثبت پرداخت یا تغییر وضعیت، روی هر ردیف بزنید.</string>
+
+    <!-- History Screen -->
+    <string name="history_empty_title">سابقه قبضی ثبت نشده است</string>
+    <string name="history_empty_desc">پس از محاسبه هر قبض یا شارژ ماهانه و زدن دکمه «ثبت در سابقه»، جزئیات و وضعیت پرداخت واحدها اینجا نگهداری می‌شود.</string>
+    <string name="history_filter_all">همه</string>
+    <string name="history_paid_label">تسویه شده</string>
+    <string name="history_unpaid_label">در انتظار پرداخت</string>
+    <string name="history_delete_cd">حذف قبض</string>
+    <string name="history_share_cd">اشتراک‌گذاری قبض</string>
+    <string name="history_delete_confirm_title">حذف سابقه قبض</string>
+    <string name="history_delete_confirm_msg">این قبض و جزئیات سهم واحدهای آن حذف خواهد شد. ادامه می‌دهید؟</string>
+    <string name="history_excluded_units_prefix">واحدهای غیرفعال این دوره:</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_create">ایجاد</string>
+    <string name="action_close">بستن</string>
+    <string name="hero_banner_cd">تصویر ساختمان مسکونی</string>
+    <string name="decrease_occupants_cd">کاهش تعداد نفرات</string>
+    <string name="increase_occupants_cd">افزایش تعداد نفرات</string>
+</resources>
